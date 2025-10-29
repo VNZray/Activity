@@ -1,1 +1,3 @@
-console.log("Hello World")
+import displayHelloWorld from "./HelloWorld";
+
+displayHelloWorld()
